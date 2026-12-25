@@ -1,0 +1,4 @@
+https://pharmacie-dune-casablanca.netlify.app/* https://pharmaciedune.ma/:splat 301!
+https://www.pharmaciedune.ma/* https://pharmaciedune.ma/:splat 301!
+/laboratoires.html / 301!
+/laboratoires / 301!
