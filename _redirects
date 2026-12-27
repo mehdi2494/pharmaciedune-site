@@ -2,3 +2,5 @@ https://pharmacie-dune-casablanca.netlify.app/* https://pharmaciedune.ma/:splat 
 https://www.pharmaciedune.ma/* https://pharmaciedune.ma/:splat 301!
 /laboratoires.html / 301!
 /laboratoires / 301!
+/avis https://search.google.com/local/writereview?placeid=ChIJSy4tYAAtpg0RMyxgc4O3_G0 302!
+/avis.html https://search.google.com/local/writereview?placeid=ChIJSy4tYAAtpg0RMyxgc4O3_G0 302!
