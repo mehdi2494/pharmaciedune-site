@@ -37,7 +37,7 @@ if(f&&cat){const rows=[...cat.tBodies[0].rows];
  addEventListener('claude:export',ev=>ev.detail.setRows('#cat',rows.map(r=>({'Médicament':r.cells[0].innerText,'Molécule':r.cells[1].innerText,'Forme':r.cells[2].innerText}))));
 }
 /* ---------- panier parapharmacie ---------- */
-const ROOT=(document.querySelector('script[src$="assets/site.js"]')?.getAttribute('src')||'assets/site.js').replace('assets/site.js','');
+const ROOT=(document.querySelector('script[src*="assets/site.js"]')?.getAttribute('src')||'assets/site.js').replace(/assets\/site\.js.*$/,'');
 const WAN="212628267296";
 const fmt=n=>n.toFixed(2).replace('.',',').replace(/\B(?=(\d{3})+(?!\d))/g,' ')+' DH';
 const getC=()=>{try{return JSON.parse(localStorage.getItem('dune_cart')||'[]')}catch(e){return []}};
